@@ -336,7 +336,7 @@ Lỗi này xảy ra khi bạn dùng ROM custom trên thiết bị.
 
 ### Cơ chế
 
-- Bước 1, BShield quét các thư mục / phân vùng như `/system`, `/system_ext` và `/product` để  kiểm tra xem có thư mục, tệp tin lineage nào không. Bạn có thể kiểm tra qua những lệnh này trên termux như sau:
+- Bước 1, BShield quét các thư mục / phân vùng như `/system`, `/system_ext` và `/product`, `/data/misc`, `/data/dalvik-cache`, `/data/resource-cache` để kiểm tra xem có thư mục, tệp tin customrom nào không. Bạn có thể kiểm tra qua những lệnh này trên termux như sau (ví dụ với lineage):
 ```sh
 find /system -iname '*lineage*' 2>/dev/null
 find /product -iname '*lineage*' 2>/dev/null
@@ -353,7 +353,7 @@ stat /system/addon.d
 - Cài đặt [HMA-OSS](https://github.com/frknkrc44/HMA-OSS) và chọn app có BShield, bật ẩn, vào mục tùy chỉnh, chế độ hoạt động danh sách đen, mở đang sử dụng thiết lập trước - chọn thêm ứng dụng ROM Tùy chỉnh.
 - Đối với cơ chế đầu tiên, hiện tại chúng ta có 2 cách khắc phục:
   - Phương pháp 1: Đối với thiết bị có hỗ trợ susfs, bạn có thể cài đặt BRENE và bật Hide Custom ROM Paths cùng Hide /system/addon.d Path. Lưu ý: Nếu bạn vẫn muốn sử dụng susfs4ksu-module, bạn có thể cần lấy danh sách từ termux bằng lệnh trong mục Cơ chế (Mechanism) ở trên và thêm vào SUS PATH LOOP.
-  - Phương pháp 2: Bạn có thể cài đặt module NoMount Bypass for BShield cùng với việc cài đặt và khởi chạy thành công module NoMount.
+  - Phương pháp 2: Bạn có thể cài đặt module NoMount Bypass for BShield (Drop), hiện tại đang thử module mới có WebUI để tùy chỉnh sâu hơn và ẩn sâu hơn, sẽ cập nhật module và hướng dẫn sử dụng sau
 
 Đối với người dùng không sử dụng susfs hay nomount, chúng tôi đang phát triển một giải pháp tạm thời qua zygisk. Tuy nhiên, nó có thể sẽ là mã nguồn đóng trong một khoảng thời gian cho đến khi có bản phát hành ổn định, tương tự như trường hợp của TreatWheel.
 
