@@ -1,0 +1,11 @@
+# Android magisk/KernelSU/APatch module files must use LF line endings,
+# otherwise the on-device shell fails with syntax errors.
+*.sh              text eol=lf
+*.prop            text eol=lf
+update-binary     text eol=lf
+updater-script    text eol=lf
+modules/**        text eol=lf
+*.js              text eol=lf
+*.css             text eol=lf
+*.html            text eol=lf
+*.md              text eol=lf

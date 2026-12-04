@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>NoMount Bypass</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="title-row">
+      <h1>NoMount Bypass</h1>
+      <button id="reload" class="icon-btn" title="Reload" aria-label="Reload">&#x21bb;</button>
+    </div>
+    <p id="status" class="status">Loading…</p>
+    <div class="controls">
+      <input id="search" type="search" placeholder="Search app or package" autocomplete="off">
+      <label class="toggle"><input id="show-system" type="checkbox"> System apps</label>
+    </div>
+  </header>
+
+  <main>
+    <ul id="list" class="list"></ul>
+    <p id="empty" class="empty" hidden>No apps match.</p>
+  </main>
+
+  <footer>
+    <span id="summary"></span>
+    <button id="apply" class="primary" disabled>Save &amp; Apply</button>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

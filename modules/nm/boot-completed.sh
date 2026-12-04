@@ -12,6 +12,9 @@ $NM_BIN version >/dev/null 2>&1 || exit 1
 HIDE_FROM="
 com.vnid
 "
+# [BSE-WebUI] merge user-managed list (managed via WebUI)
+BSE_LIST=/data/adb/nm_bypass/packages.txt
+[ -f "$BSE_LIST" ] && HIDE_FROM="$HIDE_FROM $(sed 's/#.*//' "$BSE_LIST")"
 
 UID_LIST=""
 
