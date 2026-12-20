@@ -31,7 +31,7 @@ Tài liệu này liệt kê tất cả các cơ chế kiểm tra, phát hiện l
   - [Mã lỗi 11 (Phát hiện chế độ nhà phát triển)](#m%C3%A3-l%E1%BB%97i-11-ph%C3%A1t-hi%E1%BB%87n-ch%E1%BA%BF-%C4%91%E1%BB%99-nh%C3%A0-ph%C3%A1t-tri%E1%BB%83n)
   - [Mã lỗi 12 (Phát hiện thiết bị đang sử dụng ROM tùy chỉnh)](#m%C3%A3-l%E1%BB%97i-12-ph%C3%A1t-hi%E1%BB%87n-thi%E1%BA%BFt-b%E1%BB%8B-%C4%91ang-s%E1%BB%AD-d%E1%BB%A5ng-rom-t%C3%B9y-ch%E1%BB%89nh)
     - [Cơ chế](#c%C6%A1-ch%E1%BA%BF)
-    - [Cách khắc phục](#c%C3%A1ch-kh%E1%BA%AFc-ph%E1%BB%A5c-t%E1%BA%A1m-th%E1%BB%9Di-workaround)
+    - [Cách khắc phục](#c%C3%A1ch-kh%E1%BA%AFc-ph%E1%BB%A5c)
   - [Mã lỗi 13 (Phát hiện thiết bị đang chạy dịch vụ trợ năng đang chạy)](#m%C3%A3-l%E1%BB%97i-13-ph%C3%A1t-hi%E1%BB%87n-thi%E1%BA%BFt-b%E1%BB%8B-%C4%91ang-ch%E1%BA%A1y-d%E1%BB%8Bch-v%E1%BB%A5-tr%E1%BB%A3-n%C4%83ng-%C4%91ang-ch%E1%BA%A1y)
   - [Mã lỗi 14 (Phát hiện ứng dụng cài từ nguồn không xác định)](#m%C3%A3-l%E1%BB%97i-14-ph%C3%A1t-hi%E1%BB%87n-%E1%BB%A9ng-d%E1%BB%A5ng-c%C3%A0i-t%E1%BB%AB-ngu%E1%BB%93n-kh%C3%B4ng-x%C3%A1c-%C4%91%E1%BB%8Bnh)
   - [Mã lỗi 15 (Phát hiện ứng dụng độc hại)](#m%C3%A3-l%E1%BB%97i-15-ph%C3%A1t-hi%E1%BB%87n-%E1%BB%A9ng-d%E1%BB%A5ng-%C4%91%E1%BB%99c-h%E1%BA%A1i)
