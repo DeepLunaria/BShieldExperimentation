@@ -31,7 +31,7 @@ Tài liệu này liệt kê tất cả các cơ chế kiểm tra, phát hiện l
   - [Mã lỗi 11 (Phát hiện chế độ nhà phát triển)](#m%C3%A3-l%E1%BB%97i-11-ph%C3%A1t-hi%E1%BB%87n-ch%E1%BA%BF-%C4%91%E1%BB%99-nh%C3%A0-ph%C3%A1t-tri%E1%BB%83n)
   - [Mã lỗi 12 (Phát hiện thiết bị đang sử dụng ROM tùy chỉnh)](#m%C3%A3-l%E1%BB%97i-12-ph%C3%A1t-hi%E1%BB%87n-thi%E1%BA%BFt-b%E1%BB%8B-%C4%91ang-s%E1%BB%AD-d%E1%BB%A5ng-rom-t%C3%B9y-ch%E1%BB%89nh)
     - [Cơ chế](#c%C6%A1-ch%E1%BA%BF)
-    - [Cách khắc phục tạm thời (Workaround)](#c%C3%A1ch-kh%E1%BA%AFc-ph%E1%BB%A5c-t%E1%BA%A1m-th%E1%BB%9Di-workaround)
+    - [Cách khắc phục](#c%C3%A1ch-kh%E1%BA%AFc-ph%E1%BB%A5c-t%E1%BA%A1m-th%E1%BB%9Di-workaround)
   - [Mã lỗi 13 (Phát hiện thiết bị đang chạy dịch vụ trợ năng đang chạy)](#m%C3%A3-l%E1%BB%97i-13-ph%C3%A1t-hi%E1%BB%87n-thi%E1%BA%BFt-b%E1%BB%8B-%C4%91ang-ch%E1%BA%A1y-d%E1%BB%8Bch-v%E1%BB%A5-tr%E1%BB%A3-n%C4%83ng-%C4%91ang-ch%E1%BA%A1y)
   - [Mã lỗi 14 (Phát hiện ứng dụng cài từ nguồn không xác định)](#m%C3%A3-l%E1%BB%97i-14-ph%C3%A1t-hi%E1%BB%87n-%E1%BB%A9ng-d%E1%BB%A5ng-c%C3%A0i-t%E1%BB%AB-ngu%E1%BB%93n-kh%C3%B4ng-x%C3%A1c-%C4%91%E1%BB%8Bnh)
   - [Mã lỗi 15 (Phát hiện ứng dụng độc hại)](#m%C3%A3-l%E1%BB%97i-15-ph%C3%A1t-hi%E1%BB%87n-%E1%BB%A9ng-d%E1%BB%A5ng-%C4%91%E1%BB%99c-h%E1%BA%A1i)
@@ -347,13 +347,15 @@ stat /system/addon.d
 - Bước 3, BShield kiểm tra xem app list có tồn tại app lineage hay không.
 - Bước 4, BShield kiểm tra xem trạng thái trình khởi động có mở hay không.
 
-### Cách khắc phục tạm thời (Workaround)
+### Cách khắc phục
 - Cài đặt [JingMatrix/TEESimulator](https://github.com/JingMatrix/TEESimulator), sau đó thêm tên package vào file `target.txt`.
 - Cài đặt bản mới nhất của `simple_bshield_bypass_module`
 - Cài đặt [HMA-OSS](https://github.com/frknkrc44/HMA-OSS) và chọn app có BShield, bật ẩn, vào mục tùy chỉnh, chế độ hoạt động danh sách đen, mở đang sử dụng thiết lập trước - chọn thêm ứng dụng ROM Tùy chỉnh.
 - Đối với cơ chế đầu tiên, hiện tại chúng ta có 2 cách khắc phục:
   - Phương pháp 1: Đối với thiết bị có hỗ trợ susfs, bạn có thể cài đặt BRENE và bật Hide Custom ROM Paths cùng Hide /system/addon.d Path. Lưu ý: Nếu bạn vẫn muốn sử dụng susfs4ksu-module, bạn có thể cần lấy danh sách từ termux bằng lệnh trong mục Cơ chế (Mechanism) ở trên và thêm vào SUS PATH LOOP.
-  - Phương pháp 2: Bạn có thể cài đặt module NoMount Bypass for BShield (Drop), hiện tại đang thử module mới có WebUI để tùy chỉnh sâu hơn và ẩn sâu hơn, sẽ cập nhật module và hướng dẫn sử dụng sau
+  - Phương pháp 2: Bạn cài đặt module [nleloc/nm-file-hide](https://github.com/nleloc/nm-file-hide) chạy webui để mở - vào options ở thanh điều hướng - kéo xuống tìm mục Custom ROM traces giữ mặc định bật Hide custom ROM paths, Hide /system.addon.d, Hide LineageOS strings xong bấm apply
+  <img width="576" height="1280" alt="ảnh" src="https://github.com/user-attachments/assets/3be9be5c-6593-41fa-9521-53082c04ef6c" />
+
 
 Đối với người dùng không sử dụng susfs hay nomount, chúng tôi đang phát triển một giải pháp tạm thời qua zygisk. Tuy nhiên, nó có thể sẽ là mã nguồn đóng trong một khoảng thời gian cho đến khi có bản phát hành ổn định, tương tự như trường hợp của TreatWheel.
 
