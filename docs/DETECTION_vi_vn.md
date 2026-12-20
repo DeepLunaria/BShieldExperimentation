@@ -353,7 +353,7 @@ stat /system/addon.d
 - Cài đặt [HMA-OSS](https://github.com/frknkrc44/HMA-OSS) và chọn app có BShield, bật ẩn, vào mục tùy chỉnh, chế độ hoạt động danh sách đen, mở đang sử dụng thiết lập trước - chọn thêm ứng dụng ROM Tùy chỉnh.
 - Đối với cơ chế đầu tiên, hiện tại chúng ta có 2 cách khắc phục:
   - Phương pháp 1: Đối với thiết bị có hỗ trợ susfs, bạn có thể cài đặt BRENE và bật Hide Custom ROM Paths cùng Hide /system/addon.d Path. Lưu ý: Nếu bạn vẫn muốn sử dụng susfs4ksu-module, bạn có thể cần lấy danh sách từ termux bằng lệnh trong mục Cơ chế (Mechanism) ở trên và thêm vào SUS PATH LOOP.
-  - Phương pháp 2: Bạn cài đặt module [nleloc/nm-file-hide](https://github.com/nleloc/nm-file-hide) chạy webui để mở - vào options ở thanh điều hướng - kéo xuống tìm mục Custom ROM traces giữ mặc định bật Hide custom ROM paths, Hide /system.addon.d, Hide LineageOS strings xong bấm apply
+  - Phương pháp 2: Bạn cài đặt module [nleloc/nm-file-hide](https://github.com/nleloc/nm-file-hide) chạy webui để mở - vào options ở thanh điều hướng - kéo xuống tìm mục Custom ROM traces giữ mặc định bật Hide custom ROM paths, Hide /system.addon.d, Hide LineageOS strings xong bấm apply. Với 1 số rom như LineageOS gốc với setup như trên vẫn code 12 thì cần bật thêm cả Hide more paths và Remove custom ROM props
   <img width="576" height="1280" alt="ảnh" src="https://github.com/user-attachments/assets/3be9be5c-6593-41fa-9521-53082c04ef6c" />
 
 
